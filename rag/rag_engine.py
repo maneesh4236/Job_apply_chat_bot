@@ -6,6 +6,9 @@ from langchain_huggingface import HuggingFaceEmbeddings
 from langchain.text_splitter import RecursiveCharacterTextSplitter
 from langchain_community.chat_models import ChatOpenAI
 
+import os
+
+os.environ["OPENAI_API_KEY"] = "AIzaSyCqtBQFbj71_xYRN1eAmUWIb0a2JQqCQkE"
 
 class ResumeRAG:
 
@@ -20,7 +23,7 @@ class ResumeRAG:
         # =========================
         # 📄 LOAD RESUME
         # =========================
-        loader = PyPDFLoader(resume_path)
+        loader = PyPDFLoader(r"data/rag_bot.pdf")
         documents = loader.load()
 
         # =========================

@@ -1,4 +1,4 @@
-from linkedin_bot import LinkedInBot
+from bot.linkedin_bot import LinkedInBot
 import config
 
 bot = LinkedInBot(
